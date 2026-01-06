@@ -1,0 +1,295 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    color: white;
+}
+header {
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header .d1{
+    width: 400px;
+    display: flex;
+    justify-content: space-around;
+}
+
+header .d2{
+    width: 450px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+header .d2 a button{
+    height: 40px;
+    width: 85px;
+    border: none;
+    border-radius: 25px;
+    font-size: 15px;
+    color: black;
+    font-weight: 590;
+    background-color: #38BDF8;
+}
+header .d2 a button:hover{
+     background-color: #2ebdfa;
+     cursor: pointer;
+     transform: scale(1.03);
+     transition-duration: 0.5s;
+}
+header .d2 a{
+    font-size: 16.5px;
+    font-weight: 550;
+    color: rgb(212, 210, 210);
+    text-decoration: none;
+}
+header .d2 a:hover{
+    color: #38BDF8;
+    transform: scale(1.04);
+    transition-duration: 0.5s;
+}
+
+main{
+    z-index: 0;
+    margin-top: 92px;
+    display: flex;
+    width:100%;
+}
+main .hero-section{
+    height: 600px;
+    width: 750px;
+    margin: 50px 0 0 100px;
+    padding: 110px 0 0 0;
+}
+main .hero-section h1{
+    font-size: 70px;
+    font-weight: bolder;
+}
+main .hero-section h1::after{
+    content: "Digital Experinces";
+    color: #38BDF8;
+}
+main .hero-section p{
+    font-size: 20px;
+    font-weight: 500;
+    color: #98a5ab;
+}
+main .hero-section a button{
+    height: 50px;
+    width: 150px;
+    border: none;
+    border-radius: 25px;
+    font-size: 15px;
+    color: black;
+    font-weight: 900;
+    background-color: #38BDF8;
+}
+main .hero-section a button:hover{
+     background-color: #2ebdfa;
+     cursor: pointer;
+     transform: scale(1.03);
+     transition-duration: 0.5s;
+}
+main #projects{
+    width: 100%;
+    height: 550px;
+    margin: 50px 100px 50px 100px;
+    padding: 110px 0 0 0;
+}
+main #projects h4{
+    font-size: 30px;
+    font-weight: bolder;
+}
+main #projects .projects{
+    width: 100%;
+    height: 150px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+/* Box 1 */
+main #projects .projects .amazon h5{
+    margin: 15px 0 0 20px;
+    width: fit-content;
+    background-color: #0a0a0a;
+    font-size: 25px;
+}
+main #projects .projects .amazon p{
+    color: rgb(221, 220, 220);
+    font-size: 13px;
+    margin-left: 20px;
+}
+main #projects .projects .amazon .link1{
+    display: flex;
+    width: fit-content;
+    margin: 0px 0px 0px 10px;
+    background-color: #0a0a0a;
+    border-radius: 25px;
+}
+main #projects .projects .amazon .link1 p{
+    font-size: 15px;
+    font-weight: 600;
+}
+main #projects .projects .amazon .link1 a{
+    margin: 0px 0px 0px 10px;
+}
+main #projects .projects .amazon .link1 img{
+    border: 2px solid white;
+    border-radius: 50%;
+}
+main #projects .projects .amazon .link1 img:hover{
+    transform: scale(1.1);
+    transition-duration: 0.5s;
+}
+/* Box 2 */
+main #projects .projects .spotify h5{
+    margin: 15px 0 0 20px;
+    width: fit-content;
+    background-color: #0a0a0a;
+    font-size: 25px;
+}
+main #projects .projects .spotify p{
+    color: rgb(221, 220, 220);
+    font-size: 13px;
+    margin-left: 20px;
+}
+main #projects .projects .spotify .link1{
+    display: flex;
+    width: fit-content;
+    margin: 0px 0px 0px 10px;
+    background-color: #0a0a0a;
+    border-radius: 25px;
+}
+main #projects .projects .spotify .link1 p{
+    font-size: 15px;
+    font-weight: 600;
+}
+main #projects .projects .spotify .link1 a{
+    margin: 0px 0px 0px 10px;
+}
+main #projects .projects .amazon .link1 img{
+    border-radius: 50%;
+}
+main #projects .projects .spotify .link1 img:hover{
+    transform: scale(1.1);
+    transition-duration: 0.5s;
+}
+/* Box 3 */
+main #projects .projects .osw h5{
+    margin: 15px 0 0 20px;
+    width: fit-content;
+    background-color: #0a0a0a;
+    font-size: 25px;
+}
+main #projects .projects .osw p{
+    color: rgb(221, 220, 220);
+    font-size: 13px;
+    margin-left: 20px;
+}
+main #projects .projects .osw .link1{
+    display: flex;
+    width: fit-content;
+    margin: 0px 0px 0px 10px;
+    background-color: #0a0a0a;
+    border-radius: 25px;
+}
+main #projects .projects .osw .link1 p{
+    font-size: 15px;
+    font-weight: 600;
+}
+main #projects .projects .osw .link1 a{
+    margin: 0px 0px 0px 10px;
+}
+main #projects .projects .amazon .link1 img{
+    border-radius: 50%;
+}
+main #projects .projects .osw .link1 img:hover{
+    transform: scale(1.1);
+    transition-duration: 0.5s;
+}
+main #projects .projects .amazon,.spotify,.osw{
+    background-color: #0a0a0a;
+    border-radius: 40px;
+    width: 350px;
+}
+main #projects .projects .amazon:hover ,.spotify:hover ,.osw:hover{
+    transform: scale(1.03);
+    transition-duration: 0.5s;
+    box-shadow: 0 0 40px rgba(232, 49, 49, 0.5);
+}
+main #about{
+    width: 70%;
+    height: 450px;
+    margin: 50px 100px 50px 100px;
+    padding: 110px 0 0 0;
+}
+main #about h4{
+    font-size: 30px;
+    font-weight: bolder;
+}
+main #about p{
+    font-size: 20px;
+    font-weight: 500;
+    color: #98a5ab;
+}
+main #contact{
+    width: 70%;
+    height: 450px;
+    margin: 50px 100px 50px 100px;
+    padding: 110px 0 0 0;
+}
+main #contact h4{
+    font-size: 30px;
+    font-weight: bolder;
+}
+main #contact p{
+    font-size: 20px;
+    font-weight: 500;
+    color: #98a5ab;
+}
+main #contact a button{
+    height: 50px;
+    width: 150px;
+    border: none;
+    border-radius: 25px;
+    font-size: 15px;
+    color: black;
+    font-weight: 900;
+    background-color: #38BDF8;
+}
+main #contact a button:hover{
+     background-color: #2ebdfa;
+     cursor: pointer;
+     transform: scale(1.03);
+     transition-duration: 0.5s;
+}
+
+footer{
+    z-index: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+footer p{
+    font-weight: 500;
+    color: #98a5ab;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+footer .img{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+footer .img1{
+    margin: 0px 20px 0px 20px;
+}  
+footer .img1:hover, .img2:hover{
+    transform: skew(7deg , 7deg);
+    transition-duration: 0.5s;
+}
+footer .img2{
+    margin: 0px 20px 0px 0px;
+}      
